@@ -5,7 +5,7 @@
 #include "Arduino_LED_Matrix.h"
 
 ArduinoLEDMatrix matrix;
-/*The realy board uses logic LOW to activate the relay so pin is pulled LOW to switch the relay  
+/*The relay board uses logic LOW to activate the relay so pin is pulled LOW to switch the relay  
   Digital PIN 5 is used for enabling relay to provide power to water pump filling the water tank
   Digital PIN 4 is used for enabling relay to provide power to water pump flushing the water tank
   Digital pind 9 and 10 are used for the Ultrasonic distance measuring sensor
